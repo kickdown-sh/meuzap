@@ -41,8 +41,32 @@ ficam destacados, e aparece uma barra no topo da lista com o botão
 tiverem, ela sai de todos. O botão direito numa das conversas destacadas faz o
 mesmo. **Esc**, o **X** da barra ou um clique normal desfazem a seleção.
 
+**Sem etiqueta:** a última aba reúne as conversas que ainda não têm etiqueta,
+para você ir organizando.
+
 As etiquetas ficam só neste computador. Elas não aparecem no celular nem para
 as outras pessoas.
+
+## Respostas rápidas
+
+Mensagens prontas para não digitar sempre o mesmo texto. Crie em **Gerenciar
+etiquetas… → Respostas rápidas…**. Cada resposta pode valer para **todas as
+conversas** ou só para as conversas de **uma etiqueta** (uma empresa). Para
+usar, clique no **+** da caixa de mensagem → **Respostas rápidas** e escolha
+uma: o texto entra na caixa e você ainda pode mudar antes de enviar.
+
+## Anotações
+
+Abra os dados de um contato ou grupo (clique no nome dele no topo da conversa).
+Lá tem o campo **Anotações**: escreva o que quiser lembrar sobre a pessoa. Só
+você vê, neste computador; o contato não fica sabendo.
+
+## Backup das etiquetas
+
+Em **Gerenciar etiquetas…**, o botão **Salvar backup…** guarda num arquivo as
+etiquetas, quais conversas estão em cada uma, as anotações e as respostas
+rápidas. Em outro computador (ou depois de reinstalar), **Restaurar backup…**
+traz tudo de volta. Restaurar só acrescenta: nada do que já existe é apagado.
 
 ## Atualizações
 
