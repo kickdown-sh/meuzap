@@ -6,20 +6,20 @@ um, como num CRM.
 
 ## Instalar (Windows)
 
-1. Baixe o arquivo `meuzap-v…-x86_64-pc-windows-msvc.zip` da
+1. Baixe o instalador `meuzap-v…-x86_64-pc-windows-msvc-setup.exe` da
    [versão mais nova](https://github.com/kickdown-sh/meuzap/releases/latest).
-2. Clique com o botão direito no `.zip` → **Extrair tudo…** e escolha uma pasta
-   fixa, por exemplo `Documentos\MeuZAP`. Não rode direto de dentro do `.zip`
-   nem da pasta Downloads, que costuma ser limpa.
-3. Abra o `meuzap.exe`. Na primeira vez o Windows pode mostrar
-   **"O Windows protegeu o computador"**: clique em **Mais informações** →
-   **Executar assim mesmo**. Isso acontece porque o programa não tem um
-   certificado pago de assinatura.
+2. Abra o instalador. O Windows pode mostrar **"O Windows protegeu o
+   computador"**: clique em **Mais informações** → **Executar assim mesmo**.
+   Isso acontece porque o programa não tem um certificado pago de assinatura.
+3. Clique em **Avançar** até o fim. Não precisa de senha de administrador. O
+   MeuZAP fica no menu Iniciar e na área de trabalho.
 4. No celular, abra o WhatsApp → **Dispositivos conectados** → **Conectar um
    dispositivo** e leia o QR code que aparece na tela.
 
-Para criar um atalho, clique com o botão direito no `meuzap.exe` →
-**Enviar para** → **Área de trabalho (criar atalho)**.
+Para desinstalar: **Configurações do Windows** → **Aplicativos** → **MeuZAP**.
+
+Quem prefere não instalar pode baixar o `.zip` (versão portátil), extrair numa
+pasta fixa e abrir o `meuzap.exe`. Ela também se atualiza sozinha.
 
 ## Abas por empresa
 
@@ -31,14 +31,21 @@ Para criar um atalho, clique com o botão direito no `meuzap.exe` →
    **Grupos** e os outros filtros funcionam dentro da aba aberta.
 4. Cada conversa mostra o nome da sua etiqueta, na cor dela, ao lado do nome.
 
+**Várias de uma vez:** segure **Ctrl** e clique nas conversas e grupos. Eles
+ficam destacados, e aparece uma barra no topo da lista com o botão
+**Etiquetas**. Escolha uma etiqueta para colocar em todos. Se todos já a
+tiverem, ela sai de todos. O botão direito numa das conversas destacadas faz o
+mesmo. **Esc**, o **X** da barra ou um clique normal desfazem a seleção.
+
 As etiquetas ficam só neste computador. Elas não aparecem no celular nem para
 as outras pessoas.
 
 ## Atualizações
 
-O MeuZAP procura versões novas uma vez por dia. Quando há uma, ele baixa,
-confere a assinatura e pede para reiniciar. Só são aceitas versões assinadas
-pela chave do MeuZAP.
+O MeuZAP procura versões novas ao abrir e uma vez por dia. Quando há uma, ele
+avisa; com um clique, baixa, confere a assinatura, instala e reabre. Não é
+preciso baixar nada pelo site. Só são aceitas versões assinadas pela chave do
+MeuZAP.
 
 ## Avisos
 
