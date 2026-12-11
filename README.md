@@ -31,6 +31,10 @@ pasta fixa e abrir o `meuzap.exe`. Ela também se atualiza sozinha.
    **Grupos** e os outros filtros funcionam dentro da aba aberta.
 4. Cada conversa mostra o nome da sua etiqueta, na cor dela, ao lado do nome.
 
+O **+** à direita das abas cria e edita etiquetas. Quando há mais abas do que
+cabem, ele vira uma setinha **⌄** que lista todas as abas para escolher, com
+**Gerenciar etiquetas…** no final.
+
 **Várias de uma vez:** segure **Ctrl** e clique nas conversas e grupos. Eles
 ficam destacados, e aparece uma barra no topo da lista com o botão
 **Etiquetas**. Escolha uma etiqueta para colocar em todos. Se todos já a
