@@ -6,8 +6,8 @@ um, como num CRM.
 
 ## Instalar (Windows)
 
-1. Baixe o instalador `meuzap-v…-x86_64-pc-windows-msvc-setup.exe` da
-   [versão mais nova](https://github.com/kickdown-sh/meuzap/releases/latest).
+1. **[Baixe o instalador](https://github.com/kickdown-sh/meuzap/releases/latest/download/MeuZAP-Instalador.exe)**
+   (`MeuZAP-Instalador.exe`, sempre a versão mais nova).
 2. Abra o instalador. O Windows pode mostrar **"O Windows protegeu o
    computador"**: clique em **Mais informações** → **Executar assim mesmo**.
    Isso acontece porque o programa não tem um certificado pago de assinatura.
